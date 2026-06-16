@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "79601438748",
+    "project_id": "deadlineq",
+    "storage_bucket": "deadlineq.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:79601438748:android:c04a649966e24905d3cfd9",
+        "android_client_info": {
+          "package_name": "com.deadlineq.deadlineq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcT0ZPAIn6pXCt74ij1bL9oC4H9fr4Dx8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
